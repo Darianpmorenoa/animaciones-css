@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darian'style</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="https://kit.fontawesome.com/46f970e4a0.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carattere&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="nav-bar">
+                <h1>Darian'style <i class="fa-solid fa-web-awesome"></i></h1>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="hamburger-icon" aria-label="Abrir menú de navegación">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <div class="menu-items-wrapper">
+                    <div class="box1">
+                        <a href="#">Iniciar sesión</a>
+                        <a href="#">Ayuda</a>
+                        <a href="#">Tiendas</a>
+                        <button type="button"><i class="fa-solid fa-cart-shopping"></i></button>
+                    </div>
+                    <form class="search-bar" role="search">
+                        <input type="search" placeholder="Buscar" aria-label="Buscar productos">
+                        <button type="submit" aria-label="Botón de búsqueda"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-layout">
+        <nav class="categories-nav">
+            <ul class="categories-list">
+                <li><a href="#">SALE 50% OFF</a></li>
+                <li><a href="#">Member price </a></li>
+                <li><a href="#">Localizador de tiendas</a></li>
+            </ul>
+        </nav>
+        
+        <main class="main-content">
+            <section class="gallery-section">
+                <h2>Colecciones Destacadas</h2>
+                <div class="image-gallery">
+                    <a href="#img-expanded-1" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img1.jpg" alt="Modelo con atuendo de primavera">
+                            <div class="overlay"><span>Conjunto primavera</span></div>
+                        </div>
+                    </a>
+                    <a href="#img-expanded-2" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img2.jpg" alt="Modelo con atuendo casual de otoño">
+                            <div class="overlay"><span>Conjunto Otoño</span></div>
+                        </div>
+                    </a>
+                    <a href="#img-expanded-3" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img3.jpg" alt="Modelo con vestido de noche elegante">
+                            <div class="overlay"><span>Vestido de noche</span></div>
+                        </div>
+                    </a>
+                    <a href="#img-expanded-4" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img4.jpg" alt="Ropa deportiva">
+                            <div class="overlay"><span>Calzas deportivas</span></div>
+                        </div>
+                    </a>
+                    <a href="#img-expanded-5" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img5.jpg" alt="Bolso de mano de moda">
+                            <div class="overlay"><span>Bolso más vendido</span></div>
+                        </div>
+                    </a>
+                    <a href="#img-expanded-6" class="gallery-item-link">
+                        <div class="gallery-item">
+                            <img src="assets/imgs/img6.jpg" alt="Conjunto de verano playero">
+                            <div class="overlay"><span>Conjunto bikini rosa</span></div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <a href="https://www.instagram.com/darian_.style?igsh=MXB2djFjcW84bWNsZA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i> 
+        </a>
+        <h4>El contenido de esta página web está protegido por copyright y es propiedad de Darian'Style</h4>
+    </footer>
+
+    <div id="img-expanded-1" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img1.jpg" alt="Modelo con atuendo de primavera">
+        <div class="caption">
+            <p>Blusa Detalles: $35.990</p>
+            <p>Faldón 3/4: $43.990</p>
+            <p>Oferta member price: $70.000</p>
+        </div>
+    </div>
+    <div id="img-expanded-2" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img2.jpg" alt="Atuendo casual de otoño">
+        <div class="caption">
+            <p>Chaqueta Larga Ecocuero: $79.990</p>
+            <p>Sweater Verde: $39.990</p>
+            <p>Pantalón + Cinturón: $45.990</p>
+            <p>Oferta member price: $150.000</p>
+        </div>
+    </div>
+    <div id="img-expanded-3" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img3.jpg" alt="Vestido de noche elegante">
+        <div class="caption">
+            <p>Vestido Rojo Englobado: $69.990</p>
+            <p>Bolso Elegante Negro: $39.990</p>
+            <p>Oferta Conjunto: $99.990</p>
+        </div>
+    </div>
+    <div id="img-expanded-4" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img4.jpg" alt="Ropa deportiva moderna">
+        <div class="caption">
+            <p>Calza Deportiva: $19.990</p>
+        </div>
+    </div>
+    <div id="img-expanded-5" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img5.jpg" alt="Accesorios de moda">
+        <div class="caption">
+            <p>Bolso Blanco Flores: $42.990</p>
+        </div>
+    </div>
+    <div id="img-expanded-6" class="expanded-image-container">
+        <a href="#" class="close-button" aria-label="Cerrar">&times;</a>
+        <img src="assets/imgs/img6.jpg" alt="Conjunto de verano playero">
+        <div class="caption">
+            <p>Conjunto de verano playero: $39.990</p>
+        </div>
+    </div>
+</body>
+</html>
